@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Loja de Tecnologia</title>
+    <link rel="stylesheet" href="indexEstilo.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="imagens/log.png" alt="">
+                </div>
+
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Buscar produtos...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+
+                <div class="header-icons">
+                    <a href="#" class="icon-link"><i class="far fa-heart"></i></a>
+                    <a href="#" class="icon-link cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                    <a href="#" class="icon-link"><i class="far fa-user"></i></a>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" data-category="all">Início</a></li>
+                    <li><a href="#" data-category="smartphones">Smartphones</a></li>
+                    <li><a href="#" data-category="notebooks">Notebooks</a></li>
+                    <li><a href="#" data-category="acessorios">Acessórios</a></li>
+                    <li><a href="#" data-category="tablets">Tablets</a></li>
+                    <li><a href="#" data-category="ofertas">Ofertas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="imagens/img1.png" alt="" id="9">
+                <button class="btn-primary" id="heroShopBtn">conheça os nossos <br><br>produtos <br></button>
+                <img src="imagens/img2.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <main class="container">
+        <div class="section-header">
+            <img src="imagens/querido.png" alt="">
+            
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Produtos serão inseridos via JavaScript -->
+        </div>
+
+        <!-- Categorias Section -->
+        <div class="section-header">
+         <img src="imagens/cat.png" alt="">
+        </div>
+
+        <div class="categories-grid">
+            <div class="category-card" data-category="mais vendidos">
+                <i class="fa-solid fa-spray-can-sparkles"></i>
+                <h3>Mais vendidos</h3>
+              
+            </div>
+            <div class="category-card" data-category="marcantes">
+                <i class="fas fa-laptop"></i>
+                <h3>marcantes</h3>
+    
+            </div>
+            <div class="category-card" data-category="leves">
+                <i class="fas fa-headphones"></i>
+                <h3>leves</h3>
+    
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Receba Ofertas Exclusivas</h2>
+            <p>Cadastre-se e receba promoções especiais e novidades</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Seu melhor e-mail" required>
+                <button type="submit">Cadastrar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Modal do Carrinho -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                  <img src="imagens/car 2.png" alt="">
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems">
+                    <!-- Itens do carrinho serão inseridos aqui -->
+                </div>
+                <div id="cartEmpty" class="cart-empty">
+                    <i class="fas fa-shopping-basket"></i>
+                      <img src="imagens/car.png" alt="">
+                      <p>O TOQUE DA ELEGÂNCIA, QUALIDADE, PAIXÃO E INTENSIDADE VOCÊ ENCONTRA  NOS AROMAS DA D´LONSDAN, A FRAGRÂNCIA QUE TE ACOMPANHA!</p>
+                    <button class="btn-primary" id="continueShoppingBtn">Continuar Comprando</button>
+                </div>
+            </div>
+            <div class="modal-footer" id="cartFooter" style="display: none;">
+                <div class="cart-summary">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span id="cartTotal">R$ 0,00</span>
+                    </div>
+                    <button class="btn-checkout" id="checkoutBtn">Finalizar Compra</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast de notificação -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Produto adicionado ao carrinho!</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Sobre a TechStore</h4>
+                    <p>Loja de tecnologia com os melhores produtos e preços do mercado.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Institucional</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Formas de Pagamento</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Formas de Pagamento</h4>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-barcode"></i>
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechStore - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
